@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "witherzombie",
+  "version": "${version}",
+  "name": "Wither Zombie",
+  "description": "Un zombie del Wither que aparece en las fortalezas del Nether, no se quema con el sol y aplica el efecto Wither al golpear.",
+  "authors": [],
+  "license": "CC0-1.0",
+  "icon": "assets/witherzombie/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.witherzombie.WitherZombieMod"],
+    "client": ["com.example.witherzombie.client.WitherZombieClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
